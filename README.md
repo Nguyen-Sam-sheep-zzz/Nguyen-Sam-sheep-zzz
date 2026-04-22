@@ -5,10 +5,10 @@
   <img src="https://komarev.com/ghpvc/?username=Nguyen-Sam-sheep-zzz&label=Profile%20views&color=0e75b6&style=flat" alt="Nguyen-Sam-sheep-zzz" />
 </p>
 
-- 🔭 **Dự án trọng điểm:** [VoyAI](https://github.com/Nguyen-Sam-sheep-zzz/VoyAI_AITravelPlanner.git) - Hệ thống lên kế hoạch du lịch thông minh hỗ trợ bởi AI.
-- 🌱 **Đang trau dồi:** Nâng cao kỹ năng với Next.js và tối ưu hóa hiệu năng Spring Boot Backend.
-- 👨‍💻 **Tất cả sản phẩm:** Xem tại [Portfolio Repositories](https://github.com/Nguyen-Sam-sheep-zzz)
-- 📫 **Liên hệ:** [samcoxe0307@gmail.com](mailto:samcoxe0307@gmail.com)
+- 🔭 **Featured Project:** [VoyAI](https://github.com/Nguyen-Sam-sheep-zzz/VoyAI_AITravelPlanner.git) - An AI-powered smart travel planning system.
+- 🌱 **Learning Path:** Mastering **Next.js** and optimizing **Spring Boot** backend performance.
+- 👨‍💻 **Portfolio:** Explore all my projects at [github.com/Nguyen-Sam-sheep-zzz](https://github.com/Nguyen-Sam-sheep-zzz)
+- 📫 **Reach me at:** [samcoxe0307@gmail.com](mailto:samcoxe0307@gmail.com)
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> 
