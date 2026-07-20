@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Nguyen Nhan Sam</h1>
-<h3 align="center">3rd-Year IT Student | Full-Stack Developer (Backend-leaning) | Spring Boot & Next.js</h3>
+<h3 align="center">Final-Year IT Student | Full-Stack Developer (Backend-leaning) | Spring Boot & Next.js</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Nguyen-Sam-sheep-zzz&label=Profile%20views&color=0e75b6&style=flat" alt="Nguyen-Sam-sheep-zzz" />
@@ -44,16 +44,11 @@ Role-based auth with Spring Security/JWT; 18+ table schema for courses & progres
 
 ---
 
-<h3 align="left">GitHub Stats</h3>
+<h3 align="left">GitHub Activity</h3>
 <p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Nguyen-Sam-sheep-zzz&show_icons=true&theme=tokyonight&hide_border=true" />
-    <img src="https://github-readme-stats.vercel.app/api?username=Nguyen-Sam-sheep-zzz&show_icons=true&theme=default&hide_border=true" alt="Sam's GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Nguyen-Sam-sheep-zzz&layout=compact&theme=tokyonight&hide_border=true" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nguyen-Sam-sheep-zzz&layout=compact&theme=default&hide_border=true" alt="Sam's top languages" />
-  </picture>
+  <img src="https://img.shields.io/github/stars/Nguyen-Sam-sheep-zzz?style=flat&color=0e75b6" alt="GitHub stars" />
+  <img src="https://img.shields.io/github/followers/Nguyen-Sam-sheep-zzz?style=flat&color=0e75b6" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/last-commit/Nguyen-Sam-sheep-zzz/VoyAI_AITravelPlanner?style=flat&color=0e75b6" alt="Last commit on VoyAI" />
 </p>
 
 <p align="left">
@@ -62,3 +57,4 @@ Role-based auth with Spring Security/JWT; 18+ table schema for courses & progres
     <img src="https://streak-stats.demolab.com?user=Nguyen-Sam-sheep-zzz&theme=default&hide_border=true" alt="Sam's GitHub streak" />
   </picture>
 </p>
+
